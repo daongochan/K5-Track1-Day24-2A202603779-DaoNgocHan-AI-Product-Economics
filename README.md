@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Đào Ngọc Hân
+- Mã học viên: 2A202603779
+- Lớp: H201
+- Sản phẩm AI: EV-PromoAI (Team P-052, dự án nội bộ) — hệ thống AI hai mặt phẳng (động cơ phân bổ khuyến mãi thời gian thực LightGBM/MCKP <= 1,5 ms kết hợp trợ lý kiểm toán và điều hành ngân sách LangGraph Copilot có phê duyệt 4 mắt HITL) phục vụ nội bộ đội ngũ Quản trị Doanh thu và Pháp chế của nền tảng gọi xe ô tô điện (coi các đơn vị/chi nhánh vận hành vùng là khách ở trang 1–5 và đánh giá hiệu quả toàn công ty ở trang 6); "1 việc" là 1 lượt kiểm toán báo giá (QT-...), mô phỏng ngân sách Pareto/OPE hoặc rà soát tuân thủ pháp lý và lập đề xuất điều chỉnh ngưỡng trên cổng /ops gắn với vận hành luồng báo giá thời gian thực.
+- Nguồn số liệu: Dự án của nhóm (Team P-052 · EV-PromoAI · https://github.com/AI20K-Build-Phase-Cohort-5/P-052)
 
 | Phần | Ở đâu |
 |---|---|
